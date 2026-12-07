@@ -3,7 +3,10 @@
 **Redes Adversariais Generativas aplicadas à geração de curvas diárias sintéticas de energia solar fotovoltaica em Pelotas/RS**
 
 Trabalho prático da disciplina de Redes Neurais, PPGC/UFPel, 2026
-Professor: **Anderson Ferrugem** · Aluno: **Yuri Escobar Gayer**
+
+Professor: **Anderson Ferrugem** 
+
+Aluno: **Yuri Escobar Gayer**
 
 Artigo de referência: Goodfellow, I. et al. (2014). *Generative Adversarial Nets*. NeurIPS, 2672–2680. [arXiv:1406.2661](https://arxiv.org/abs/1406.2661)
 
