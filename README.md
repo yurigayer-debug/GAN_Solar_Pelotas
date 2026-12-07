@@ -12,7 +12,7 @@ Artigo de referência: Goodfellow, I. et al. (2014). *Generative Adversarial Net
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yurigayer-debug/GAN_Solar_Pelotas/blob/main/GAN_Solar_Pelotas.ipynb)
 
-**Vídeo da apresentação:** [inserir link] · **Bancada interativa:** [inserir link público]
+> **Vídeo da apresentação:** [inserir link] · **Bancada interativa:** [inserir link público]
 
 ---
 
@@ -29,8 +29,7 @@ Treinei o GAN do artigo com 16 anos de dados horários de geração solar de Pel
 
 ## 1. O problema
 
-Para dimensionar baterias e testar o despacho de energia em nano e microrredes com cargas críticas, é preciso simular muitos dias de geração solar, inclusive dias raros. A série histórica tem só cerca de 5.800 dias.
-
+Para simulçao de fluxo de potencia em baterias e avaliar diferentes cenários de despacho de energia em uma nano e microrredes de energia com cargas críticas, é 
 Este projeto treina um GAN para **gerar dias novos e estatisticamente realistas** a partir dos dados horários do [PVGIS](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en) para Pelotas. Um teste cego mede se um discriminador, uma pessoa e um juiz independente conseguem identificar qual curva é sintética.
 
 ---
