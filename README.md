@@ -5,13 +5,13 @@
 > Trabalho prático da disciplina de Redes Neurais, PPGC/UFPel, 2026
 > Professor: **Anderson Ferrugem**
 > Aluno: **Yuri Escobar Gayer**
-> Artigo de referência: Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., & Bengio, Y. (2014). *Generative adversarial nets*. NeurIPS, 2672–2680.
+> Artigo de referência: https://arxiv.org/abs/1406.2661 Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., & Bengio, Y. (2014). *Generative adversarial nets*. NeurIPS, 2672–2680.
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yurigayer-debug/GAN_Solar_Pelotas/blob/main/GAN_Solar_Pelotas.ipynb)
 
 ## O problema
 
-Para simular operaçoes de baterias e diferentes cenários de despacho de energia em nano e microrredes, pode ser interessante analisar e em alguns casos de projetos de cargas críticas testar diferentes curvas diarias de geração solar. Este projeto treina um **GAN** com 16 anos de dados horários de Pelotas/RS para **inventar dias novos e estatisticamente realistas**.
+Para simular operaçoes de fluxo de energia em baterias e diferentes cenários de despacho de energia em nano e microrredes de energia conectado à rede da distribuidora, pode ser necessário analisar em  casos de projetos de cargas críticas testar diferentes curvas diarias de geração solar. Este prototipo treina um **GAN** com aproximadamente 15 anos de dados horários de Pelotas/RS para conseguir gerar dias sintéestatisticamente realistas e a brincadeira é tentar o discriminador tanto manual quando autmatizado conseguir identificar a diferença entre curva solar diaria gerada sintética ou curva obtida do site europeu PVGIS https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en
 
 ## Como funciona
 
@@ -87,9 +87,8 @@ Com os dados de teste do repositório, o C2ST mostrou que o GAN acerta o **níve
 
 ## Extensão: GAN condicional ao dia do ano (`--cond`)
 
-O GAN do artigo recebe só o ruído z, então **não sabe a data**: um dia gerado pode ter cara de janeiro ou de julho com a mesma chance.
-A extensão (Mirza & Osindero, 2014) dá a G e a D a data como (sen, cos) do dia do ano, e o jogo vira *"esta curva é real **para esta data**?"*.
-
+O GAN do artigo recebe só o ruído z, então nao era conhecida a data, foi imple,mentado maneira de escolher.
+A extensão (Mirza & Osindero, 2014) dá a G e a D a data como (sen, cos) do dia do ano, assim a curva de geracao diaria fica dentro da sazonalidade que ocorre devido a posicao da terra em relacão ao sol em diferentes épocas do ano.
 | Mudança | Por que melhora |
 |---|---|
 | G(z, c) e D(x, c), c = (sen 2πd/365, cos 2πd/365) | O ano é um círculo: 31/dez fica ao lado de 1/jan |
@@ -102,7 +101,7 @@ Com os dados de teste: o erro mensal caiu de **1,16 para 0,38 kWh/kWp/dia** (ref
 ![Energia mensal](validacao/fig_energia_mensal.png)
 
 ## Limitações e Trabalhos Futuros
-- Cada dia é independente; sequências de dias (frentes frias) exigiriam modelos temporais (TimeGAN).
+- Cada dia é independente; sequências de dias (frentes frias ou frentes quentes por exemplo) exigiriam modelos temporais (TimeGAN).
 - O MLP suaviza a curva hora a hora: rampas bruscas de nuvem ficam sub-representadas. Um discriminador convolucional (DCGAN 1D) ou perda espectral são caminhos.
 - PVGIS é **modelado a partir de satélite**, não medido; validar com dados de inversores reais pode ser interessante.
-- Treinado só para Pelotas: generalização para outros climas de diferentes cidades não foi testada.
+- Treinado neste primeiro protótipo apenas para a cidade  Pelotas/RS: outros climas de diferentes cidades não foi implementado mas pode ficar legal.
