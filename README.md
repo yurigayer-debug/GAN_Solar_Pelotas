@@ -2,10 +2,10 @@
 
 **Generative Adversarial Nets aplicadas à geração de cenários de curva de geracao diaria sintéticas de energia solar fotovoltaica na cidade de Pelotas**
 
-> Trabalho prático da disciplina de Redes Neurais, PPGC/UFPel, 2026
-> Professor: **Anderson Ferrugem**
-> Aluno: **Yuri Escobar Gayer**
-> Artigo de referência: https://arxiv.org/abs/1406.2661 Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., & Bengio, Y. (2014). *Generative adversarial nets*. NeurIPS, 2672–2680.
+Trabalho prático da disciplina de Redes Neurais, PPGC/UFPel, 2026
+Professor: **Anderson Ferrugem**
+Aluno: **Yuri Escobar Gayer**
+Artigo de referência: https://arxiv.org/abs/1406.2661 Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., & Bengio, Y. (2014). *Generative adversarial nets*. NeurIPS, 2672–2680.
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yurigayer-debug/GAN_Solar_Pelotas/blob/main/GAN_Solar_Pelotas.ipynb)
 
