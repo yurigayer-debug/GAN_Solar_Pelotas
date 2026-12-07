@@ -1,0 +1,433 @@
+{
+  "vazamento": {
+    "dist_teste_treino_aleatoria": 0.12115813046693802,
+    "dist_teste_treino_por_ano": 0.11999000608921051,
+    "quase_copias_aleatoria_pct": 1.36986301369863,
+    "quase_copias_por_ano_pct": 1.461187214611872
+  },
+  "por_conjunto": {
+    "real × real": {
+      "c2st_curva_pct": [
+        51.188301046689354,
+        2.1527760009636387
+      ],
+      "c2st_dia_pct": [
+        51.432054241498314,
+        3.450430090832432
+      ],
+      "c2st_com_data_pct": [
+        52.40706900755564,
+        2.159663797795648
+      ],
+      "erro_energia_mensal": [
+        0.35582034289836884,
+        0.0864497104032308
+      ],
+      "validos_fisicos_pct": [
+        99.87834549878346,
+        0.17204544554417142
+      ],
+      "copias_pct": [
+        1.4598540145985401,
+        0.14899572644666534
+      ],
+      "aspereza": [
+        0.06079756344358126,
+        0.0012929373101989217
+      ],
+      "ks_rampas": [
+        0.0122710850961625,
+        0.0031168400623236233
+      ]
+    },
+    "GAN (artigo)": {
+      "c2st_curva_pct": [
+        96.19482556978862,
+        0.5394238003314922
+      ],
+      "c2st_dia_pct": [
+        60.21309097607931,
+        1.7041747135285292
+      ],
+      "c2st_com_data_pct": [
+        96.01217706998189,
+        1.12179835728521
+      ],
+      "erro_energia_mensal": [
+        0.8226470152537028,
+        0.02311917964796698
+      ],
+      "validos_fisicos_pct": [
+        57.07762557077626,
+        10.569173522688082
+      ],
+      "copias_pct": [
+        0.030441400304414,
+        0.043050641168130746
+      ],
+      "aspereza": [
+        0.06589671596884727,
+        0.01131214412472864
+      ],
+      "ks_rampas": [
+        0.04736648035956235,
+        0.005572323696344635
+      ]
+    },
+    "GAN + filtro": {
+      "c2st_curva_pct": [
+        96.37747406959534,
+        0.864236450232162
+      ],
+      "c2st_dia_pct": [
+        65.05327224731445,
+        1.252914511556931
+      ],
+      "c2st_com_data_pct": [
+        96.25570774078369,
+        1.2454967135229804
+      ],
+      "erro_energia_mensal": [
+        1.1256892085075378,
+        0.23171217260683255
+      ],
+      "validos_fisicos_pct": [
+        99.87823439878234,
+        0.17220256467252257
+      ],
+      "copias_pct": [
+        0.091324200913242,
+        0.07456589780161882
+      ],
+      "aspereza": [
+        0.05804288759827614,
+        0.010087721148007244
+      ],
+      "ks_rampas": [
+        0.06338893249626694,
+        0.0101656457434908
+      ]
+    },
+    "cGAN (extensão)": {
+      "c2st_curva_pct": [
+        95.28158108393352,
+        0.5980797172763233
+      ],
+      "c2st_dia_pct": [
+        61.79604331652323,
+        9.47231546602076
+      ],
+      "c2st_com_data_pct": [
+        96.52968049049377,
+        0.32502408493001367
+      ],
+      "erro_energia_mensal": [
+        0.3222895761330922,
+        0.15086914985209063
+      ],
+      "validos_fisicos_pct": [
+        83.22678843226788,
+        13.796974904721885
+      ],
+      "copias_pct": [
+        0.0,
+        0.0
+      ],
+      "aspereza": [
+        0.06999549269676208,
+        0.0036623869650804454
+      ],
+      "ks_rampas": [
+        0.05018839976856806,
+        0.007820490833564802
+      ]
+    },
+    "cGAN + filtro": {
+      "c2st_curva_pct": [
+        95.281583070755,
+        0.9441734760921435
+      ],
+      "c2st_dia_pct": [
+        61.70471906661987,
+        8.244280850017027
+      ],
+      "c2st_com_data_pct": [
+        96.4687983194987,
+        0.6928344069565343
+      ],
+      "erro_energia_mensal": [
+        0.39813220500946045,
+        0.05179640279781228
+      ],
+      "validos_fisicos_pct": [
+        100.0,
+        0.0
+      ],
+      "copias_pct": [
+        0.0,
+        0.0
+      ],
+      "aspereza": [
+        0.06901956101258595,
+        0.0031727155138271
+      ],
+      "ks_rampas": [
+        0.04626510334073975,
+        0.00952076352085269
+      ]
+    },
+    "sorteio (mesmo mês)": {
+      "c2st_curva_pct": [
+        52.054792642593384,
+        0.9750761625262483
+      ],
+      "c2st_dia_pct": [
+        50.41095713774363,
+        1.2454954023957028
+      ],
+      "c2st_com_data_pct": [
+        53.881277640660606,
+        1.035901654797665
+      ],
+      "erro_energia_mensal": [
+        0.261579488714536,
+        0.02972488323469342
+      ],
+      "validos_fisicos_pct": [
+        100.0,
+        0.0
+      ],
+      "copias_pct": [
+        100.0,
+        0.0
+      ],
+      "aspereza": [
+        0.06208625560005506,
+        0.0010260517905704804
+      ],
+      "ks_rampas": [
+        0.009095189129529372,
+        0.0013876554084183584
+      ]
+    }
+  },
+  "n_sementes": 3,
+  "detalhes": [
+    {
+      "conjunto": "real × real",
+      "c2st_curva_pct": 53.382086753845215,
+      "c2st_dia_pct": 48.81170094013214,
+      "c2st_com_data_pct": 54.113346338272095,
+      "erro_energia_mensal": 0.45075657963752747,
+      "aspereza": 0.061402805149555206,
+      "validos_fisicos_pct": 99.63503649635037,
+      "copias_pct": 1.2773722627737227,
+      "ks_energia": 0.06087284324583997,
+      "ks_rampas": 0.010795534232685478
+    },
+    {
+      "conjunto": "GAN (artigo)",
+      "c2st_curva_pct": 96.62100672721863,
+      "c2st_dia_pct": 57.80822038650513,
+      "c2st_com_data_pct": 97.44292497634888,
+      "erro_energia_mensal": 0.7901960611343384,
+      "aspereza": 0.07032190263271332,
+      "validos_fisicos_pct": 47.397260273972606,
+      "copias_pct": 0.0,
+      "ks_energia": 0.0328767123287671,
+      "ks_rampas": 0.0419674606098448
+    },
+    {
+      "conjunto": "GAN + filtro",
+      "c2st_curva_pct": 97.07762598991394,
+      "c2st_dia_pct": 63.37899565696716,
+      "c2st_com_data_pct": 97.6255714893341,
+      "erro_energia_mensal": 1.4289740324020386,
+      "aspereza": 0.06365414708852768,
+      "validos_fisicos_pct": 99.63470319634703,
+      "copias_pct": 0.091324200913242,
+      "ks_energia": 0.3278538812785388,
+      "ks_rampas": 0.07590114046584061
+    },
+    {
+      "conjunto": "cGAN (extensão)",
+      "c2st_curva_pct": 94.52054500579834,
+      "c2st_dia_pct": 74.15525317192078,
+      "c2st_com_data_pct": 96.80365324020386,
+      "erro_energia_mensal": 0.5355367064476013,
+      "aspereza": 0.07500158250331879,
+      "validos_fisicos_pct": 64.01826484018265,
+      "copias_pct": 0.0,
+      "ks_energia": 0.12694063926940635,
+      "ks_rampas": 0.05287584275395151
+    },
+    {
+      "conjunto": "cGAN + filtro",
+      "c2st_curva_pct": 94.24657821655273,
+      "c2st_dia_pct": 71.59817218780518,
+      "c2st_com_data_pct": 96.712327003479,
+      "erro_energia_mensal": 0.441914826631546,
+      "aspereza": 0.07346435636281967,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 0.0,
+      "ks_energia": 0.10684931506849316,
+      "ks_rampas": 0.041498531629275914
+    },
+    {
+      "conjunto": "sorteio (mesmo mês)",
+      "c2st_curva_pct": 51.232874393463135,
+      "c2st_dia_pct": 48.76712262630463,
+      "c2st_com_data_pct": 54.52054738998413,
+      "erro_energia_mensal": 0.25681278109550476,
+      "aspereza": 0.06306809931993484,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 100.0,
+      "ks_energia": 0.03378995433789955,
+      "ks_rampas": 0.007210057950557652
+    },
+    {
+      "conjunto": "real × real",
+      "c2st_curva_pct": 48.26325476169586,
+      "c2st_dia_pct": 49.17733073234558,
+      "c2st_com_data_pct": 49.36014711856842,
+      "erro_energia_mensal": 0.2416389435529709,
+      "aspereza": 0.059000689536333084,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 1.4598540145985401,
+      "ks_energia": 0.03995249469568585,
+      "ks_rampas": 0.009411764449377746
+    },
+    {
+      "conjunto": "GAN (artigo)",
+      "c2st_curva_pct": 95.43378949165344,
+      "c2st_dia_pct": 61.27853989601135,
+      "c2st_com_data_pct": 94.70319747924805,
+      "erro_energia_mensal": 0.8423288464546204,
+      "aspereza": 0.05037021264433861,
+      "validos_fisicos_pct": 71.78082191780823,
+      "copias_pct": 0.091324200913242,
+      "ks_energia": 0.0657534246575342,
+      "ks_rampas": 0.045094659791583336
+    },
+    {
+      "conjunto": "GAN + filtro",
+      "c2st_curva_pct": 95.15981674194336,
+      "c2st_dia_pct": 65.38812518119812,
+      "c2st_com_data_pct": 94.6118712425232,
+      "erro_energia_mensal": 0.8665780425071716,
+      "aspereza": 0.043878186494112015,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 0.182648401826484,
+      "ks_energia": 0.19452054794520557,
+      "ks_rampas": 0.05100143235172727
+    },
+    {
+      "conjunto": "cGAN (extensão)",
+      "c2st_curva_pct": 95.98173499107361,
+      "c2st_dia_pct": 51.14155411720276,
+      "c2st_com_data_pct": 96.712327003479,
+      "erro_energia_mensal": 0.22170725464820862,
+      "aspereza": 0.066341832280159,
+      "validos_fisicos_pct": 95.79908675799086,
+      "copias_pct": 0.0,
+      "ks_energia": 0.04292237442922364,
+      "ks_rampas": 0.05813571443806198
+    },
+    {
+      "conjunto": "cGAN + filtro",
+      "c2st_curva_pct": 96.52968049049377,
+      "c2st_dia_pct": 51.41552686691284,
+      "c2st_com_data_pct": 97.1689522266388,
+      "erro_energia_mensal": 0.32538214325904846,
+      "aspereza": 0.06626609712839127,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 0.0,
+      "ks_energia": 0.05753424657534245,
+      "ks_rampas": 0.05955376643064397
+    },
+    {
+      "conjunto": "sorteio (mesmo mês)",
+      "c2st_curva_pct": 53.4246563911438,
+      "c2st_dia_pct": 51.7808198928833,
+      "c2st_com_data_pct": 54.70319390296936,
+      "erro_energia_mensal": 0.22779224812984467,
+      "aspereza": 0.06252062320709229,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 100.0,
+      "ks_energia": 0.046575342465753455,
+      "ks_rampas": 0.009565428955033844
+    },
+    {
+      "conjunto": "real × real",
+      "c2st_curva_pct": 51.91956162452698,
+      "c2st_dia_pct": 56.30713105201721,
+      "c2st_com_data_pct": 53.747713565826416,
+      "erro_energia_mensal": 0.37506550550460815,
+      "aspereza": 0.0619891956448555,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 1.6423357664233578,
+      "ks_energia": 0.10467847182375001,
+      "ks_rampas": 0.016605956606424277
+    },
+    {
+      "conjunto": "GAN (artigo)",
+      "c2st_curva_pct": 96.52968049049377,
+      "c2st_dia_pct": 61.552512645721436,
+      "c2st_com_data_pct": 95.89040875434875,
+      "erro_energia_mensal": 0.8354161381721497,
+      "aspereza": 0.0769980326294899,
+      "validos_fisicos_pct": 52.054794520547944,
+      "copias_pct": 0.0,
+      "ks_energia": 0.05936073059360736,
+      "ks_rampas": 0.055037320677258916
+    },
+    {
+      "conjunto": "GAN + filtro",
+      "c2st_curva_pct": 96.89497947692871,
+      "c2st_dia_pct": 66.39269590377808,
+      "c2st_com_data_pct": 96.52968049049377,
+      "erro_energia_mensal": 1.0815155506134033,
+      "aspereza": 0.06659632921218872,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 0.0,
+      "ks_energia": 0.24931506849315066,
+      "ks_rampas": 0.06326422467123294
+    },
+    {
+      "conjunto": "cGAN (extensão)",
+      "c2st_curva_pct": 95.34246325492859,
+      "c2st_dia_pct": 60.09132266044617,
+      "c2st_com_data_pct": 96.07306122779846,
+      "erro_energia_mensal": 0.2096247673034668,
+      "aspereza": 0.06864306330680847,
+      "validos_fisicos_pct": 89.86301369863014,
+      "copias_pct": 0.0,
+      "ks_energia": 0.04840182648401825,
+      "ks_rampas": 0.03955364211369067
+    },
+    {
+      "conjunto": "cGAN + filtro",
+      "c2st_curva_pct": 95.0684905052185,
+      "c2st_dia_pct": 62.1004581451416,
+      "c2st_com_data_pct": 95.5251157283783,
+      "erro_energia_mensal": 0.42709964513778687,
+      "aspereza": 0.06732822954654694,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 0.0,
+      "ks_energia": 0.05753424657534245,
+      "ks_rampas": 0.03774301196229937
+    },
+    {
+      "conjunto": "sorteio (mesmo mês)",
+      "c2st_curva_pct": 51.50684714317322,
+      "c2st_dia_pct": 50.68492889404297,
+      "c2st_com_data_pct": 52.42009162902832,
+      "erro_energia_mensal": 0.30013343691825867,
+      "aspereza": 0.060670044273138046,
+      "validos_fisicos_pct": 100.0,
+      "copias_pct": 100.0,
+      "ks_energia": 0.0474885844748858,
+      "ks_rampas": 0.01051008048299662
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "rmse_perfil_medio": 0.04031025245785713,
+  "energia_media_real_kWh_kWp": 3.869133949279785,
+  "energia_media_gan_kWh_kWp": 3.8761179447174072,
+  "ks_energia_diaria": 0.0273972602739726,
+  "dist_nn_teste_media": 0.11999000608921051,
+  "dist_nn_gan_media": 0.17048987746238708,
+  "gan_copias_quase_exatas_pct": 0.547945205479452,
+  "D_real_final": 0.502148608098159,
+  "D_fake_final": 0.501830047046816
+}

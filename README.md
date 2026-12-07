@@ -74,18 +74,30 @@ A avaliação inicial (D = 0,5, perfil médio, energia diária) deixava cinco br
 | 4 | **Sem referência** | Sorteio de dias históricos | O sorteio é realista, mas é 100% cópia; mostra o que o GAN acrescenta |
 | 5 | **Treino único** | 3 sementes, média ± desvio | GANs são instáveis (colapso de modo); o resultado precisa se repetir |
 
-<!-- Substitua pelos números de validacao/validacao.json (dados PVGIS) -->
-| Conjunto | C2ST curva (%) | C2ST dia (%) | Dias válidos (%) | Cópias (%) |
-|---|---|---|---|---|
-| Real × real (referência) | … | … | … | … |
-| GAN | … | … | … | … |
-| GAN + filtro físico | … | … | 100 | … |
-| Sorteio histórico | … | … | 100 | 100 |
+Resultados do treino no Colab com os dados PVGIS de Pelotas (300 épocas, média de 3 sementes, teste em 2018–2020). Arquivos completos em [`resultados/`](resultados/).
 
-Com os dados de teste do repositório, o C2ST mostrou que o GAN acerta o **nível do dia** (energia e pico, ~65%) mas gera curvas **mais suaves** que as reais (~96% na curva hora a hora): faltam as rampas bruscas de nuvens passageiras (`validacao/fig_rampas.png`). O D = 0,5 do treino não revelava isso.
+| Conjunto | C2ST curva (%) | C2ST dia (%) | Dias válidos (%) | Erro mensal (kWh/kWp/dia) | Cópias (%) |
+|---|---|---|---|---|---|
+| Real × real (referência) | 51,2 ± 2,2 | 51,4 ± 3,5 | 99,9 | 0,36 | 1,5 |
+| GAN (artigo) | 96,2 ± 0,5 | 60,2 ± 1,7 | 57,1 ± 10,6 | 0,82 | 0,0 |
+| GAN + filtro físico | 96,4 ± 0,9 | 65,1 ± 1,3 | 99,9 | 1,13 | 0,1 |
+| cGAN (extensão) | 95,3 ± 0,6 | 61,8 ± 9,5 | 83,2 ± 13,8 | 0,32 ± 0,15 | 0,0 |
+| cGAN + filtro físico | 95,3 ± 0,9 | 61,7 ± 8,2 | 100 | 0,40 | 0,0 |
+| Sorteio histórico (mesmo mês) | 52,1 ± 1,0 | 50,4 ± 1,2 | 100 | 0,26 | 100 |
 
-![Real vs. falso](outputs_s0/fig_real_vs_falso.png)
-![Rampas](validacao/fig_rampas.png)
+C2ST = acurácia de um classificador independente (50% = indistinguível). "Curva" usa as 24 horas; "dia" usa só energia e pico.
+
+**Leitura.** No fim do treino, D(real) = D(falso) = 0,50 e a perda de D = 1,386 = 2·ln 2: o equilíbrio do Teorema 1. Mesmo assim:
+
+- **Energia e pico do dia estão certos**: com só esses dois números, o juiz acerta ~60%, perto do chute.
+- **A sazonalidade vem com o cGAN**: o erro mensal cai de 0,82 para 0,32 kWh/kWp/dia, o mesmo nível da diferença entre dois grupos de anos reais (0,36).
+- **A forma hora a hora ainda denuncia o gerador** (~96%). As curvas geradas saem serrilhadas: rampas bruscas (|Δ| > 0,25 kW/kWp) em 11–17% das horas, contra 8% nos dias reais. Os dias reais concentram as rampas perto de ±0,2, a subida e a descida regulares de um dia de céu claro.
+- **Sem filtro, 57% (GAN) e 83% (cGAN) dos dias são fisicamente possíveis**; com o filtro, 100%, e sem copiar o treino.
+
+Conclusão: o critério do artigo (D = 0,5) é **necessário, mas não suficiente**.
+
+![Real vs. falso](resultados/gan_real_vs_falso.png)
+![Rampas](resultados/fig_rampas.png)
 
 ## Extensão: GAN condicional ao dia do ano (`--cond`)
 
@@ -100,7 +112,7 @@ A extensão (Mirza & Osindero, 2014) dá a G e a D a data como (sen, cos) do dia
 
 Com os dados de teste: o erro mensal caiu de **1,16 para 0,38 kWh/kWp/dia** (referência real × real: 0,34) e os dias válidos pelos limites do mês subiram de **64% para 90%**. A suavidade hora a hora (C2ST da curva ~96%) não muda: é um problema de arquitetura, não de condição.
 
-![Energia mensal](validacao/fig_energia_mensal.png)
+![Energia mensal](resultados/fig_energia_mensal.png)
 
 ## Limitações e Trabalhos Futuros
 - Cada dia é independente; sequências de dias (frentes frias ou frentes quentes por exemplo) exigiriam modelos temporais (TimeGAN).
