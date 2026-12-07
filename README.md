@@ -1,8 +1,9 @@
 # ☀️ GAN Solar Pelotas
 
-**Generative Adversarial Nets aplicadas à geração de cenários sintéticos de energia solar fotovoltaica**
+**Generative Adversarial Nets aplicadas à geração de cenários de curva de geracao diaria sintéticas de energia solar fotovoltaica na cidade de Pelotas**
 
-> Trabalho prático da disciplina de Aprendizado Profundo, PPGC/UFPel, 2026
+> Trabalho prático da disciplina de Redes Neurais, PPGC/UFPel, 2026
+> Professor: **Anderson Ferrugem**
 > Aluno: **Yuri Escobar Gayer**
 > Artigo de referência: Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., Courville, A., & Bengio, Y. (2014). *Generative adversarial nets*. NeurIPS, 2672–2680.
 
@@ -10,7 +11,7 @@
 
 ## O problema
 
-Para dimensionar baterias e simular o despacho de microrredes, são necessários **muitos cenários** de geração solar. Medições reais são poucas, e repetir sempre os mesmos anos históricos não representa a variabilidade do clima. Este projeto treina um **GAN** com 16 anos de dados horários de Pelotas/RS para **inventar dias novos e estatisticamente realistas**.
+Para simular operaçoes de baterias e diferentes cenários de despacho de energia em nano e microrredes, pode ser interessante analisar e em alguns casos de projetos de cargas críticas testar diferentes curvas diarias de geração solar. Este projeto treina um **GAN** com 16 anos de dados horários de Pelotas/RS para **inventar dias novos e estatisticamente realistas**.
 
 ## Como funciona
 
@@ -100,8 +101,8 @@ Com os dados de teste: o erro mensal caiu de **1,16 para 0,38 kWh/kWp/dia** (ref
 
 ![Energia mensal](validacao/fig_energia_mensal.png)
 
-## Limitações e próximos passos
+## Limitações e Trabalhos Futuros
 - Cada dia é independente; sequências de dias (frentes frias) exigiriam modelos temporais (TimeGAN).
 - O MLP suaviza a curva hora a hora: rampas bruscas de nuvem ficam sub-representadas. Um discriminador convolucional (DCGAN 1D) ou perda espectral são caminhos.
-- PVGIS é **modelado a partir de satélite**, não medido; validar com dados de inversores reais é o próximo passo.
-- Treinado só para Pelotas: generalização para outros climas não foi testada.
+- PVGIS é **modelado a partir de satélite**, não medido; validar com dados de inversores reais pode ser interessante.
+- Treinado só para Pelotas: generalização para outros climas de diferentes cidades não foi testada.
