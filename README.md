@@ -31,7 +31,6 @@ dia real (PVGIS) ─────────────────────
 | Divisão | Treino 2005–2017, teste 2018–2020 (anos inteiros) | Dias vizinhos são parecidos; dividir por dia vaza informação |
 | Treino | Algoritmo 1, k = 1, Adam (lr 2e-4, β1 = 0,5), batch 128, 300 épocas | O artigo usa SGD com momentum; Adam converge mais estável |
 
-**Código próprio** (PyTorch), escrito a partir do artigo. Dados: © European Union, PVGIS ([re.jrc.ec.europa.eu/pvg_tools](https://re.jrc.ec.europa.eu/pvg_tools/)).
 
 ## Como executar
 
