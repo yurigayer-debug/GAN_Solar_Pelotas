@@ -23,7 +23,7 @@ Treinei o GAN do artigo com 16 anos de dados horários de geração solar de Pel
 > **Conclusão:** o critério do artigo (D = 0,5) é **necessário, mas não suficiente** para dizer que os dados gerados são indistinguíveis dos reais.
 
 ![Curvas reais e sintéticas lado a lado](resultados/gan_real_vs_falso.png)
-*Linha de cima: dias reais do PVGIS. Linha de baixo: dias gerados pelo GAN. Energia e pico batem; o gerador denuncia-se pelo serrilhado hora a hora.*
+*Linha de cima: dias reais do PVGIS. Linha de baixo: dias gerados pelo GAN.*
 
 ---
 
