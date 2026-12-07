@@ -1,0 +1,6 @@
+data/
+__pycache__/
+outputs_test/
+validacao_test/
+outputs*/*.npy
+outputs*/*.pt
